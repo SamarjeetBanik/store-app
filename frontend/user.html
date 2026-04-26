@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store App — Shop</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <nav class="navbar">
+    <h1>🛒 Store App</h1>
+    <div style="display:flex;align-items:center;gap:1rem;">
+      <span id="welcomeMsg"></span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container" style="padding-bottom: 80px;">
+
+    <p class="section-title">Available Products</p>
+
+    <!-- Product cards injected by user.js -->
+    <div class="product-grid" id="productGrid">
+      <p class="state-msg">Loading products…</p>
+    </div>
+
+  </div>
+
+  <!-- Fixed checkout bar at the bottom -->
+  <div class="checkout-bar">
+    <span>Ready to order?</span>
+    <button class="btn-checkout" id="checkoutBtn">Checkout</button>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/user.js"></script>
+</body>
+</html>
